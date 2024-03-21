@@ -10,9 +10,9 @@ from helpers import Helpers
 class Module:
 ```
 
-3. Create _\_\_init\_\__ method with an additional _parent_ arg
+3. In Module class, create _\_\_init\_\__ method with an additional _parent_ arg
 ```python
-def __init__(self, parent):
+    def __init__(self, parent):
 ```
 
 4. REQUIRED attributes in _\_\_init\_\__ method:
