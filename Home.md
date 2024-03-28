@@ -126,7 +126,7 @@ class Module:
     def set_return_data(self, value, title=False):
         '''Prepare the output for chat widget (Textbox).'''
         
-        # The output, as is (without formattings)
+        # The output (before optional formatting)
         self.return_value = value
 
         # If the output is a list, will it be converted to a string?
