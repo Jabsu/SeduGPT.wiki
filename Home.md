@@ -90,7 +90,7 @@ class Module:
 </details>
 <br/>
 
-5. OPTIONAL attributes in _\_\_init\_\__ method:
+5. Optional attributes in _\_\_init\_\__ method:
 
 <details>
 
@@ -108,7 +108,7 @@ class Module:
 </details>
 <br/>
 
-6. REQUIRED methods (class functions)
+6. Mandatory methods
 
 <details>
 
