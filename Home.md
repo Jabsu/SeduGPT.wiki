@@ -16,7 +16,7 @@ class Module:
     def __init__(self, parent):
 ```
 
-4. REQUIRED attributes in _\_\_init\_\__ method:
+4. REQUIRED attributes in _\_\_init\_\__ method
 <details>
 
 ```python
@@ -91,7 +91,7 @@ class Module:
 </details>
 <br/>
 
-5. Optional attributes in _\_\_init\_\__ method:
+5. Optional attributes in _\_\_init\_\__ method
 
 <details>
 
