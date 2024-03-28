@@ -98,7 +98,7 @@ class Module:
     # Translations
     # Dictionaries should be named as origin-target (e.g. 'en-fi'); the order does not matter (could
     # be 'fi-en' as well), as long as the origin language is the same as the default language defined
-    # in default settings
+    # in self.defaults
         self.translations = {
             "en-fi": {
                 "word or phrase": "sana tai lause",
@@ -114,7 +114,7 @@ class Module:
 
 ```python
     # This method is only necessary if the module is supposed to output something into chat widget,
-    # in which case you should call this at the end of your method 
+    # in which case you should call this at the end of your trigger-specific method 
     # (args: value = output, title = optional title)
     def set_return_data(self, value, title=False):
         '''Prepare the output for chat widget (Textbox).'''
