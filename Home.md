@@ -1,7 +1,8 @@
 # Instructions for module creation
 
-1. Import _Helpers_ (methods shared with other modules and parent class)
+1. Import _re_ (regex library) and _Helpers_ (methods shared with other modules)
 ```python
+import re
 from helpers import Helpers
 ```
 
