@@ -107,9 +107,12 @@ class Module:
         }
 
         # Instruct GPT4All how to present your output (requires self.return_value)
+        # Key must be named after your trigger-specific method
         # Optional variable: %u = user name
-        self.gpt_instructions = """Let's pretend you are a depressed and paranoid android named Marvin.
-                                Please create a sad poem about the following text:"""
+        self.gpt_instructions = {
+            "my_method": """Let's pretend you are a depressed and paranoid android named Marvin.
+            Please create a sad poem about the following text:"""
+        }
 
 ```
 </details>
